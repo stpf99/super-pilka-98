@@ -1,7 +1,3 @@
-https://github.com/stpf99/super-pilka-98/blob/386c21c85e48e09268cda4de3337c9f6fcc77969/super-pilka-98-10.html
-
-https://github.com/stpf99/super-pilka-98/blob/386c21c85e48e09268cda4de3337c9f6fcc77969/super-pilka-98-zrodla-10.zip
-
 # Super Piłka ’98
 
 Samodzielna gra piłkarska 3D na komputer. Otwórz `super-pilka-98.html` w przeglądarce z obsługą WebGL. Gra działa z dysku, także offline. Przed meczem możesz ustawić tryb solo, dwóch graczy lokalnie lub mecz dwóch drużyn komputerowych.
